@@ -1,0 +1,5 @@
+google-genai
+python-dotenv
+numpy
+rank-bm25
+pypdf
